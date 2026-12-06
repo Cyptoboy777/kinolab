@@ -1,0 +1,16 @@
+{
+  "summary": "The Studio renders and completes its demo flow, but Demo mode returns a bundled sample video rather than a clip generated from the prompt. In the supplied screenshot, the custom-backend result also appears to be about one second despite the selected five-second duration; that discrepancy needs checking in the configured GPU backend.",
+  "groups": [
+    {
+      "title": "It should generate a prompt-specific clip",
+      "checks": [
+        {
+          "label": "Demo generation returns the bundled sample instead of a prompt-specific video",
+          "status": "failed",
+          "startSeconds": 2.7,
+          "endSeconds": 6.8
+        }
+      ]
+    }
+  ]
+}
